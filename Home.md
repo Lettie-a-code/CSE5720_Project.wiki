@@ -1,8 +1,8 @@
-# Campus Makerspace Equipment Checkout Application
+# Office of Student Leadership and Engagement OSLE Student Organization Events and Equipment Reservations System
 
 ## Overview
 
-This project is a database-backed web application for managing equipment checkout activities in a campus makerspace. It extends an earlier database project by connecting a revised PostgreSQL design to a backend API and a simple web interface.
+This project is a database-backed web application for managing room reservation and equipment checkout activities in a campus makerspace. It extends an earlier database project by connecting a revised PostgreSQL design to a backend API and a simple web interface.
 
 The application is intended to demonstrate how database design, normalization, SQL, indexing, backend programming, and frontend development work together in a practical workflow.
 
